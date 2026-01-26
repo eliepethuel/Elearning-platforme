@@ -1,7 +1,7 @@
 from django.urls import path
-from website.views.website_views import home
+from website.views.website_views import login
 
 urlpatterns = [
-    path('', home, name='home'),
+    path('', login, name='login'),
 
 ]
